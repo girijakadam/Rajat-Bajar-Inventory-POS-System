@@ -1,0 +1,28 @@
+# Maven target directory
+target/
+
+# IDE configurations
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.vscode/
+
+# Local database properties
+src/main/resources/db.properties
+
+# Dynamic files
+src/main/webapp/assets/uploads/*
+!src/main/webapp/assets/uploads/.gitkeep
+
+# System and temporary logs
+*.log
+tmp/
+temp/
+powershell.exe
+
+# Build artifacts and environment secrets
+*.war
+.env.*
+.git-old/

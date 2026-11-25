@@ -1,0 +1,6 @@
+# MySQL Database Configuration Example
+# Copy this file to db.properties and fill in your local MySQL settings.
+db.driver=com.mysql.cj.jdbc.Driver
+db.url=jdbc:mysql://localhost:3306/rajat_bajar?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+db.username=YOUR_DB_USERNAME
+db.password=YOUR_DB_PASSWORD
