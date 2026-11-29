@@ -14,6 +14,10 @@ FROM tomcat:10.1-jre17-temurin
 
 COPY --from=build /app/target/RajatBajarInventoryManagementSystem.war /usr/local/tomcat/webapps/ROOT.war
 
+# Render assigns the PORT environment variable
+ENV PORT=8080
+
 EXPOSE 8080
 
-CMD ["catalina.sh", "run"]
+# Configure Tomcat to listen on Render's assigned port
+CMD ["sh", "-c", "sed -i 's/port=\"8080\"/port=\"'${PORT}'\"/' /usr/local/tomcat/conf/server.xml && catalina.sh run"]
