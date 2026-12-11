@@ -127,6 +127,9 @@ The application follows an MVC-style architecture.
 ### Product Management
 ![Products](screenshots/products.png)
 
+### Cashier Dashboard
+![Cashier Dashboard](screenshots/cashier-dashboard.png)
+
 ### Invoice
 ![Invoice](screenshots/invoice.png)
 
