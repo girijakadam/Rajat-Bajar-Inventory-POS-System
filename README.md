@@ -121,20 +121,20 @@ The application follows an MVC-style architecture.
 ### Super Admin Dashboard
 ![Dashboard](screenshots/super-admin-dashboard.png)
 
-### POS Billing
-![POS Billing](screenshots/pos-billing1.png)
-
 ### Product Management
 ![Products](screenshots/products.png)
+
+### Sales Reports
+![Sales Reports](screenshots/sales-reports.png)
 
 ### Cashier Dashboard
 ![Cashier Dashboard](screenshots/cashier-dashboard.png)
 
+### POS Billing
+![POS Billing](screenshots/pos-billing1.png)
+
 ### Invoice
 ![Invoice](screenshots/invoice.png)
-
-### Sales Reports
-![Sales Reports](screenshots/sales-reports.png)
 
 ## Installation and Setup
 
