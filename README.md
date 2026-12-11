@@ -2,6 +2,10 @@
 
 A Java-based web application for managing supermarket inventory, staff access, point-of-sale billing, invoices and sales reporting.
 
+## 🌐 Live Demo
+
+🚀 **[View Live Website](https://rajat-bajar-inventory.onrender.com/)**
+
 ## Project Overview
 
 Rajat Bajar is a supermarket management application designed to support daily store operations through a centralized system.
