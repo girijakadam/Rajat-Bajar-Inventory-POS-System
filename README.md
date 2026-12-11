@@ -115,14 +115,23 @@ The application follows an MVC-style architecture.
 
 ## Screenshots
 
-Add or retain screenshots of the actual application in the `screenshots/` directory.
+### Login
+![Login](screenshots/login.png)
 
-- Login
-- Super Admin dashboard
-- POS billing
-- Product management
-- Invoice
-- Sales reports
+### Super Admin Dashboard
+![Dashboard](screenshots/super-admin-dashboard.png)
+
+### POS Billing
+![POS Billing](screenshots/pos-billing1.png)
+
+### Product Management
+![Products](screenshots/products.png)
+
+### Invoice
+![Invoice](screenshots/invoice.png)
+
+### Sales Reports
+![Sales Reports](screenshots/sales-reports.png)
 
 ## Installation and Setup
 
